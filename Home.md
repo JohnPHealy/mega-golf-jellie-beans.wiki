@@ -12,7 +12,7 @@ I returned to the floating through space approach with the 2nd level, by using i
 
 ![initial draft 2](https://cdn.discordapp.com/attachments/805765604241440788/812366512698425404/refined_plan.png)
 
-![level 2 but with meteors + alt angle] (https://cdn.discordapp.com/attachments/805765604241440788/812366452933394522/rtsg.png)
+![level 2 but with meteors + alt angle](https://cdn.discordapp.com/attachments/805765604241440788/812366452933394522/rtsg.png)
 
 
 ## James McCoy Everard (C20498184):
