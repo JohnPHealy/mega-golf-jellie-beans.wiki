@@ -14,6 +14,11 @@ I returned to the floating through space approach with the 2nd level, by using i
 
 ![level 2 but with meteors + alt angle](https://cdn.discordapp.com/attachments/805765604241440788/812366452933394522/rtsg.png)
 
+https://assetstore.unity.com/packages/2d/textures-materials/sky/worldskies-free-skybox-pack-86517
+https://www.123rf.com/photo_68967407_stone-meteorite-or-coal.html
+
+
+
 
 ## James McCoy Everard (C20498184):
 After several discussions and establishing what was intended by my teammates I decided to create levels that would act as good transitions from one concept to another, starting with the ball landing in a crater, reminiscent of an asteroid impact due to Kellies levels taking place in space and ending the second level in a forest, leading into Mohans own levels.
