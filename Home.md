@@ -11,7 +11,7 @@ This was the concept for the forest level, the idea was to give two path choices
 
 When the forest level was being built, I realized that I would have to create an easier sight into the cave. So therefore I cut open the right side of it, to allow for a view into the cave. While still giving the message that the ball is in the entrance of the cave.
 
-![Forest Level Done](file:///C:/Users/James%20Mohan/Pictures/Forest%20Level%20Unity.JPG)
+![Forest Level Done](file:///C:/Users/James%20Mohan/Pictures/Forest%20Level%20Unity.png)
 
 
 
