@@ -2,7 +2,18 @@
 
 The concept for these 6 levels was to tell a story of a golf ball traveling from space and its journey down to earth.
 
-## Kellie
+## Kellie Meagher (C20454772)
+
+My Main goal was to create a level with a space theme, with moving obstacles a kin to a meteor shower with some allusion to the idea of floating through space without the need to directly alter the gravity of physics behind the game play. I also initially intended for it to feel like you were getting closer to earth with a change in the sky and textures, but building a level based round this proved difficult and returned to the deep space setting as a result, after a few unsuccessful attempts al well as  some attempts at moving parts carrying the ball onto a higher plane which i unfortunately wasn't able to implement successfully.
+
+I returned to the floating through space approach with the 2nd level, by using invisible ramps to create this affect, originally, this was also to have animated asteroids, which unfortunately stopped working as I reached the end of the process.  
+
+![Initial draft 1](https://cdn.discordapp.com/attachments/805765604241440788/812366702402207795/Screenshot_2021-02-08_143849.png)
+
+![initial draft 2](https://cdn.discordapp.com/attachments/805765604241440788/812366512698425404/refined_plan.png)
+
+![level 2 but with meteors + alt angle] (https://cdn.discordapp.com/attachments/805765604241440788/812366452933394522/rtsg.png)
+
 
 ## James McCoy Everard (C20498184):
 After several discussions and establishing what was intended by my teammates I decided to create levels that would act as good transitions from one concept to another, starting with the ball landing in a crater, reminiscent of an asteroid impact due to Kellies levels taking place in space and ending the second level in a forest, leading into Mohans own levels.
