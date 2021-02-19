@@ -9,16 +9,21 @@ This was the concept for the forest level, the idea was to give two path choices
 ![Forest Level Plan](file:///C:/Users/James%20Mohan/Pictures/Forest%20level%20re-done.jpg)
 
 When the forest level was being built, I realized that I would have to create an easier sight into the cave. So therefore I cut open the right side of it, to allow for a view into the cave. While still giving the message that the ball is in the entrance of the cave.
+
 ![Forest Level Done](file:///C:/Users/James%20Mohan/Pictures/Forest%20Level%20Unity.JPG)
 
 
+
 The concept for the cave level was was to also give the player two path choices while one giving a safe, yet patient route. The other would give a high-risk, high-reward way to complete the level. The right is a thin passage way that allows for difficult but quick completion. The other allows for a longer, safer, yet more patient way to complete the level.
+
 ![Cave Level Plan](file:///C:/Users/James%20Mohan/Pictures/Cave%20level%20re-done.jpg)
 
 When the level was being built I realized that the right hand side was too difficult to gain access to. So, I put a slight incline for the first "jump" and a decline for the second "jump", to make it a bit easier for the player.
+
 ![Cave Level Done](file:///C:/Users/James%20Mohan/Pictures/Cave%20Level%20Unity.JPG)
 
 Very obviously I used an asset pack for the trees, rocks and mushrooms. I also built the campfire with using the scale tool along with the rock and stump assets from the pack.
+
 https://assetstore.unity.com/packages/3d/environments/fantasy/glowing-forest-79686
 
 
