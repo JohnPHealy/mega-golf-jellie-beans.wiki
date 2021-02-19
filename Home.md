@@ -12,6 +12,10 @@ When the forest level was being built, I realized that I would have to create an
 ![Forest Level Done](file:///C:/Users/James%20Mohan/Pictures/Forest%20Level%20Unity.JPG)
 
 
+The concept for the cave level was was to also give the player two path choices while one giving a safe, yet patient route. The other would give a high-risk, high-reward way to complete the level. The right is a thin passage way that allows for difficult but quick completion. The other allows for a longer, safer, yet more patient way to complete the level.
+
+
+
 
 
 
