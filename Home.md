@@ -27,7 +27,7 @@ When the level was being built I realized that the right hand side was too diffi
 
 ![Cave Level Done](https://cdn.discordapp.com/attachments/805765604241440788/812350994158977044/proud_level.JPG)
 
-Very obviously I used an asset pack for the trees, rocks and mushrooms. I also built the campfire with using the scale tool along with the rock and stump assets from the pack.
+Very obviously I used an asset pack for the bridges, trees, rocks and mushrooms. I also built the campfire with using the scale tool along with the rock and stump assets from the pack.
 
 https://assetstore.unity.com/packages/3d/environments/fantasy/glowing-forest-79686
 
