@@ -2,7 +2,7 @@
 
 The concept for these 6 levels was to tell a story of a golf ball traveling from space and its journey down to earth.
 
-## James Mohan:
+## James Mohan (C20305011):
 At first I thought of the idea for the level to be in a cave. However, I wondered how 2 levels would translate into this. So, instead I decided to create a forest level with a cave entrance which would then transition to the cave level.
 
 This was the concept for the forest level, the idea was to give two path choices. The one on the left would lead to a drawbridge that would go up and down, providing a timing mechanic for the player. The one on the right would lead to a campfire. If hit this campfire would send the player back to the beginning.
